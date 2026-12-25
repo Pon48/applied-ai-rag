@@ -1,7 +1,7 @@
 import numpy as np
 from sentence_transformers import SentenceTransformer
 
-# 1. Load a fast, industry-standard embedding model (outputs 384 numbers per sentence)
+# 1. Load a fast, industry-standard embedding model (outputs 384 numbers per sentence). In other words, it can convert each sentence into a 384 numbered vector.
 print("Loading embedding model...")
 model = SentenceTransformer("all-MiniLM-L6-v2")
 
