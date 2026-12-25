@@ -2,7 +2,9 @@ import fitz  # PyMuPDF
 import tiktoken
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 
-# 1. EXTRACT TEXT + CONVERT TABLES TO MARKDOWN
+# 1. EXTRACT TEXT + CONVERT TABLES TO MARKDOWN..when an LLM reads 
+# | DPDP Act | Digital Personal Data Protection Act |  (markdown tables), 
+# it understands row-and-column relationships far better than flattened lines of text.
 def load_pdf_with_tables(pdf_path: str) -> list[dict]:
     doc = fitz.open(pdf_path)
     pages = []
