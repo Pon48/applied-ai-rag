@@ -45,4 +45,4 @@ def search(query: str, top_k: int = 2):
 # Test queries (Notice: queries use completely different words from the documents!)
 search("Can I close my housing loan early without paying extra charges?")
 search("How many vacation days do staff get?")
-search("What happens if I break my Fixed Deposit before maturity?")
+search("What happens if I break my Fixed Deposit  before maturity?")
